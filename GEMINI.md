@@ -4,7 +4,7 @@
 
 Follow the INT SDD Blueprint V1.0.
 
-The project repository is the primary source of project context.
+The project repository is the primary source of project context,
 
 Do not rely on chat history as the project's permanent source of truth.
 
@@ -54,7 +54,7 @@ Merge
 ↓
 Release
 ↓
----
+--
 
 ## Core Rules
 
